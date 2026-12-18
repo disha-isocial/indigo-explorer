@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INDIGO Toolkit explorer | DISHA</title>
+<meta name="description" content="Find the pages of INDIGO HCD Toolkit 2.0 and the Facilitator Guide that support each moment of the DISHA learner and HCD Expert journeys.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16304d">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="top__inner">
+    <a class="brand" href="#/j/c1/learner" aria-label="INDIGO Toolkit explorer, home">
+      <img src="assets/img/disha-logo-en.png" alt="DISHA" width="120" height="28">
+      <span class="brand__name">Toolkit explorer</span>
+    </a>
+    <nav class="views" aria-label="Views">
+      <a href="#/j" data-view="journeys">Journeys</a>
+      <a href="#/tools" data-view="tools">All tools</a>
+      <a href="#/chapters" data-view="chapters">Chapters and cases</a>
+    </nav>
+    <button class="search-open" type="button" aria-haspopup="dialog" aria-controls="search">
+      <span>Search</span><kbd>/</kbd>
+    </button>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <h1 id="hero-title">Which tool, which page?</h1>
+      <p>Pick a cohort and a moment in its journey. Each moment points to the pages of INDIGO HCD Toolkit 2.0 and the Facilitator Guide that support it.</p>
+    </div>
+    <div class="hero__controls">
+      <div class="seg" role="radiogroup" aria-label="Cohort" id="seg-cohort">
+        <button role="radio" data-cohort="c1">Cohort 1 <span>CSO practitioners</span></button>
+        <button role="radio" data-cohort="c2">Cohort 2 <span>Public sector and LGIs</span></button>
+      </div>
+      <div class="seg seg--lens" role="radiogroup" aria-label="Journey" id="seg-lens">
+        <button role="radio" data-lens="learner">Learner journey</button>
+        <button role="radio" data-lens="expert">HCD Expert journey</button>
+      </div>
+    </div>
+  </div>
+  <div class="strip" id="strip" aria-label="Journey overview"></div>
+</section>
+
+<main id="main" tabindex="-1">
+  <section class="view view--journeys" id="view-journeys" aria-label="Journey">
+    <div class="journey">
+      <div class="journey__route">
+        <div id="facts"></div>
+        <ol class="route" id="route"></ol>
+        <div class="after" id="after"></div>
+      </div>
+      <div class="journey__detail" id="detail-col">
+        <article class="detail" id="detail" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="view view--tools" id="view-tools" aria-labelledby="tools-title" hidden>
+    <div class="wrap">
+      <div class="view__head">
+        <h2 id="tools-title">All tools, checklists and templates</h2>
+        <p>The 52 tool cards, 3 readiness checklists and 7 guidance sections of Toolkit 2.0, with the 15 templates from the Facilitator Guide appendix.</p>
+      </div>
+      <div class="filters" id="filters">
+        <label class="filters__search"><span class="vh">Filter by name</span>
+          <input type="search" id="tool-q" placeholder="Filter by name, ID or purpose" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="Phase" id="f-phase"></div>
+        <div class="chips" role="group" aria-label="More filters" id="f-more"></div>
+      </div>
+      <p class="count" id="tool-count" aria-live="polite"></p>
+      <div id="tool-list"></div>
+    </div>
+  </section>
+
+  <section class="view view--chapters" id="view-chapters" aria-labelledby="chapters-title" hidden>
+    <div class="wrap">
+      <div class="view__head">
+        <h2 id="chapters-title">Chapters and cases</h2>
+        <p>For reading around a tool: the chapters of both books, the case studies in Toolkit 2.0, and what neither book covers yet.</p>
+      </div>
+      <div id="chapters-body"></div>
+    </div>
+  </section>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <button class="drawer__close" type="button" id="drawer-close">Close</button>
+  <div class="drawer__body" id="drawer-body"></div>
+</aside>
+
+<dialog class="search" id="search" aria-label="Search">
+  <form method="dialog" class="search__form" onsubmit="return false">
+    <label class="vh" for="search-q">Search tools, chapters and journey moments</label>
+    <input id="search-q" type="search" placeholder="Search tools, chapters and journey moments" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="search-results">
+    <button type="button" class="search__close" id="search-close">Close</button>
+  </form>
+  <ul class="search__results" id="search-results" role="listbox"></ul>
+  <p class="search__hint">Try "journey map", "T23", "remote" or "energiser".</p>
+</dialog>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<footer class="foot">
+  <div class="foot__credits">
+    <div class="foot__inner">
+      <div class="foot__project">
+        <span>Project</span>
+        <img src="assets/img/disha-logo-en.png" alt="DISHA" width="140" height="32">
+      </div>
+      <img class="foot__impl" src="assets/img/implementer-lockup.png" alt="Implemented by Nagorik Uddyog and iSocial" width="240" height="73">
+    </div>
+  </div>
+  <div class="foot__funders">
+    <img src="assets/img/funder-strip.png" alt="Supported by Switzerland. In partnership with Canada. Funded by the European Union. Nagorikata Civic Engagement Fund." width="1600" height="124">
+  </div>
+  <div class="foot__small">
+    <div class="foot__inner foot__inner--stack">
+      <p>An optional support tool for the DISHA Toolkit Localization Workshop, 19–20 December 2026. The journeys and day plans are drafts that the workshop will revise. DISHA: Designing Inclusive Services Through Human-centered Approaches.</p>
+      <p>INDIGO HCD Toolkit 2.0 and the INDIGO HCD Facilitator Guide are by Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH. They are shared here unmodified, under their Creative Commons non-commercial, no-derivatives terms. This site does not adapt their content. It lists titles and page numbers, and the one-line descriptions are DISHA's own. GIZ does not endorse this site.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* Network first, cache as fallback, so the site keeps working on weak venue Wi-Fi
    after one visit. Bump VERSION when you publish a change you want everyone to get. */
-var VERSION = 'disha-explorer-v1';
+var VERSION = 'disha-explorer-v2';
 var CORE = ['./', 'index.html', 'app.css', 'app.js', 'data.js',
   'assets/img/disha-logo-en.png', 'assets/img/implementer-lockup.png', 'assets/img/funder-strip.png', 'assets/img/favicon.png'];
 

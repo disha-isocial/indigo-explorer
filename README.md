@@ -1,6 +1,6 @@
 # INDIGO Toolkit explorer (DISHA)
 
-An optional support tool for the DISHA Toolkit Localization Workshop, 19–20 December 2026. It maps the DISHA learner and HCD Expert journeys (Cohort 1 and Cohort 2) to the pages of INDIGO HCD Toolkit 2.0 and the INDIGO HCD Facilitator Guide.
+An optional support tool for the DISHA Toolkit Localization Workshop, December 2026. It maps the DISHA learner and HCD Expert journeys (Cohort 1 and Cohort 2) to the pages of INDIGO HCD Toolkit 2.0 and the INDIGO HCD Facilitator Guide.
 
 Live site: https://disha-isocial.github.io/indigo-explorer/
 
@@ -16,9 +16,9 @@ Live site: https://disha-isocial.github.io/indigo-explorer/
 
 ## Sources
 
-- DISHA Corpus Map, INDIGO resource package (17 Dec 2026): tool IDs, page numbers and one-line descriptions.
-- Participant Journey Grid (18 Dec 2026): draft day-by-day placement of tools (iSocial).
-- DISHA learner and HCD Expert journeys, pre-reads (17 Dec 2026).
+- DISHA Corpus Map, INDIGO resource package (December 2026): tool IDs, page numbers and one-line descriptions.
+- Participant Journey Grid (December 2026): draft day-by-day placement of tools (iSocial).
+- DISHA learner and HCD Expert journeys, pre-reads (December 2026).
 
 Page numbers are PDF pages. Printed Toolkit 2.0 pages are 8 lower. Facilitator Guide PDF and printed pages match.
 

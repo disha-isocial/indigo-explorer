@@ -229,7 +229,7 @@
         '</span><span class="dc">' + count + (count === 1 ? ' item' : ' items') + '</span></button></li>';
     }).join('') + '</ul>';
   }
-  var DRAFT = 'Draft placement by iSocial from the Participant Journey Grid (18 December). Reference only: tables revise it on Day 2.';
+  var DRAFT = 'Draft placement by iSocial from the Participant Journey Grid (December 2026). Reference only: tables revise it on Day 2.';
 
   function learnerDetail(st) {
     var c = D.cohorts[S.cohort], h = '', no = stepNo(S.cohort, st.id);
@@ -558,7 +558,7 @@
     }
     pendingReveal = false;
     renderDrawer();
-    document.title = (S.item ? ITEM[S.item].name + ' | ' : '') + 'INDIGO Toolkit explorer | DISHA';
+    document.title = (S.item ? ITEM[S.item].name + ' | ' : '') + 'INDIGO Toolkit Explorer | DISHA';
     firstPaint = false;
   }
   render();
